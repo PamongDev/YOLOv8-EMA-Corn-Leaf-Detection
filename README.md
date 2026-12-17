@@ -1,1 +1,0 @@
-# YOLOv8-EMA-Corn-Leaf-Detection
